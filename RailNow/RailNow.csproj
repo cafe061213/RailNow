@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Product>RailNow 臺鐵即時動態</Product>
+    <Description>臺鐵列車動態與準誤點監測</Description>
+    <ApplicationIcon>App.ico</ApplicationIcon>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="HtmlAgilityPack" Version="1.11.72" />
+    <PackageReference Include="OxyPlot.Wpf" Version="2.2.0" />
+    <Resource Include="City.png" />
+    <Resource Include="Logo.png" />
+    <Resource Include="App.ico" />
+  </ItemGroup>
+</Project>
+
